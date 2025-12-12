@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小琉球三天兩夜夢幻之旅</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 12px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--timeline-color, #3b82f6); /* Default to blue */
+            border: 2px solid white;
+        }
+        .day-card {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease-in-out;
+            overflow: hidden; /* To contain the image */
+        }
+        .day-card:hover {
+            transform: translateY(-5px);
+        }
+        .hero-section {
+            /* User-provided image URL */
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://i.meee.com.tw/nn8pbpO.png') no-repeat center center/cover;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section text-white text-center py-20 md:py-32 px-4">
+        <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">小琉球三天兩夜</h1>
+        <p class="text-lg md:text-2xl font-light">探索海龜、陽光與蔚藍海岸的夢幻之旅</p>
+        <p class="mt-2 text-sm md:text-base">2025/10/10 - 2025/10/12</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12 md:py-16">
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12">
+            <!-- Day 1 -->
+            <div class="day-card">
+                <div class="p-6 md:p-8">
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 border-b-4 border-blue-500 pb-3">Day 1: 初見琉球・環島探險</h2>
+                    <div class="relative border-l-2 border-blue-200 ml-2" style="--timeline-color: #3b82f6;">
+                        <!-- Itinerary Items -->
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-blue-600">08:50 - 09:30</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">啟程・登島</h3>
+                            <p class="text-gray-500 text-sm">大福琉球航運 (東港鹽埔) → 大福漁港</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-blue-600">10:35 - 11:35</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">龍蝦洞</h3>
+                            <p class="text-gray-500 text-sm">探索奇特的珊瑚礁岩洞，聆聽海浪的聲音。</p>
+                            <img id="longxia-cave-img" src="https://i.meee.com.tw/KGwET4f.png" alt="龍蝦洞的岩石海岸景觀" class="mt-3 rounded-lg shadow-md w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x600/a0aec0/ffffff?text=圖片載入失敗'">
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-blue-600">11:40 - 13:10</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">午餐時光</h3>
+                            <p class="text-gray-500 text-sm">蜜仔琉部 Mizi’s House</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-blue-600">13:13 - 13:43</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">特色小吃</h3>
+                            <p class="text-gray-500 text-sm">YOYO起司捲</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-blue-600">13:49 - 17:36</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">午後景點巡禮</h3>
+                            <p class="text-gray-500 text-sm">望海亭 → 山豬溝 → 蛤板灣 → 厚石魚澳</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-blue-600">17:39 - 18:39</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">天然泳池戲水</h3>
+                            <p class="text-gray-500 text-sm">大福亭天然游泳池</p>
+                        </div>
+                        <div class="timeline-item pl-8">
+                            <p class="font-bold text-blue-600">18:44 - 20:14</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">晚餐 & 休息</h3>
+                            <p class="text-gray-500 text-sm">漁人酒肆 → 琉意旅宿</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="day-card">
+                 <img id="day2-card-img" src="https://i.meee.com.tw/UY7Kk21.png" alt="在清澈海水中游泳的海龜特寫" class="w-full h-48 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x400/48bb78/ffffff?text=圖片載入失敗'">
+                <div class="p-6 md:p-8">
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 border-b-4 border-green-500 pb-3">Day 2: 與龜同游・深度體驗</h2>
+                    <div class="relative border-l-2 border-green-200 ml-2" style="--timeline-color: #22c55e;">
+                        <!-- Itinerary Items -->
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-green-600">08:07 - 09:07</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">活力早餐</h3>
+                            <p class="text-gray-500 text-sm">洪媽媽早餐店</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-green-600">09:13 - 11:51</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">海上活動：SUP/獨木舟</h3>
+                            <p class="text-gray-500 text-sm mt-1">在專業教練帶領下，划著SUP或獨木舟，漂浮在蔚藍海面上，尋找海龜的蹤跡，享受與牠們共游的難忘體驗。</p>
+                            <img id="sup-img" src="https://i.meee.com.tw/0sJgfpx.png" alt="人們在小琉球玩SUP立式划槳" class="mt-3 rounded-lg shadow-md w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x600/48bb78/ffffff?text=圖片載入失敗'">
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-green-600">11:54 - 15:08</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">午餐與點心</h3>
+                            <p class="text-gray-500 text-sm">梨小籠 → 小琉球諾亞方舟 → 天台角冰店</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-green-600">15:16 - 17:16</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">潮間帶探索</h3>
+                            <p class="text-gray-500 text-sm">杉福潮間帶，發現豐富海洋生態。</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-green-600">17:23 - 18:23</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">欣賞日落</h3>
+                            <p class="text-gray-500 text-sm">落日亭，欣賞絕美晚霞。</p>
+                        </div>
+                        <div class="timeline-item pl-8">
+                            <p class="font-bold text-green-600">18:29 - 19:29</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">在地晚餐</h3>
+                            <p class="text-gray-500 text-sm">好窄食堂</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="day-card">
+                 <div class="p-6 md:p-8">
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 border-b-4 border-amber-500 pb-3">Day 3: 悠閒時光・伴手禮</h2>
+                    <div class="relative border-l-2 border-amber-200 ml-2" style="--timeline-color: #f59e0b;">
+                        <!-- Itinerary Items -->
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-amber-600">09:30 - 10:30</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">特色愛玉</h3>
+                            <p class="text-gray-500 text-sm">小本愛玉 小琉球旗艦店</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-amber-600">10:41 - 11:41</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">沙灘漫步</h3>
+                            <p class="text-gray-500 text-sm">中澳沙灘</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-amber-600">11:44 - 13:07</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">伴手禮 & 午餐</h3>
+                            <p class="text-gray-500 text-sm">禾豐手撕魷魚 → 夏味鮮海鮮</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-amber-600">13:10 - 14:10</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">可愛雞蛋糕</h3>
+                            <p class="text-gray-500 text-sm">海龜燒雞蛋糕</p>
+                        </div>
+                        <div class="timeline-item pl-8 mb-8">
+                            <p class="font-bold text-amber-600">14:16 - 15:46</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">最後巡禮</h3>
+                            <p class="text-gray-500 text-sm">花瓶石，小琉球的經典地標。</p>
+                        </div>
+                        <div class="timeline-item pl-8">
+                            <p class="font-bold text-amber-600">15:52</p>
+                            <h3 class="font-semibold text-lg text-gray-700 mt-1">滿載而歸</h3>
+                            <p class="text-gray-500 text-sm">於白沙尾渡船碼頭準備搭船，告別美麗的小琉球。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8">
+        <p class="text-gray-500">行程由 AI 助手協助規劃・祝您旅途愉快！</p>
+    </footer>
+
+    <!-- The script for dynamic image generation has been removed for stability. -->
+
+</body>
+</html>
